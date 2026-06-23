@@ -1,0 +1,12 @@
+netflix_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      threads: 16
+      account: DIPHSJP-RK62621
+      user: Lokesh3108
+      database: DEMO_DB
+      warehouse: COMPUTE_WH
+      schema: PUBLIC
+      password: Nandhu@8179568910

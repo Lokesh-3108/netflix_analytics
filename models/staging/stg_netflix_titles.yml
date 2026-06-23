@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_netflix_titles
+    description: Cleaned Netflix titles with standardized ratings
+    columns:
+      - name: show_id
+        description: Unique identifier for each show
+        tests:
+          - unique
+          - not_null
+      - name: title
+        description: Name of the movie or TV show
+        tests:
+          - not_null
+      - name: type
+        description: Whether it's a Movie or TV Show
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Movie', 'TV Show']
+      - name: release_year
+        description: Year the content was released
+      - name: duration
+        description: Length of content
+      - name: description
+        description: Plot summary
+      - name: content_rating
+        description: Age rating (cleaned, nulls replaced with UNRATED)
