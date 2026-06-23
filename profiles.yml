@@ -9,4 +9,4 @@ netflix_analytics:
       database: DEMO_DB
       warehouse: COMPUTE_WH
       schema: PUBLIC
-      password: Nandhu@8179568910
+       # Password will be provided via environment variable
